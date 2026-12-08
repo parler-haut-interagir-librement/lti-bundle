@@ -24,9 +24,9 @@
         "ext-mbstring": "*",
         "ext-sodium": "*",
         "doctrine/dbal": "^4.6",
-        "phil/lti": "^0.2.2@dev",
-        "phil/safe-http": "^0.2.5@dev",
-        "phil/url": "^0.1.4@dev",
+        "phil/lti": "^0.2.3@dev",
+        "phil/safe-http": "^0.3.0@dev",
+        "phil/url": "^0.1.6@dev",
         "psr/clock": "^1.0",
         "psr/event-dispatcher": "^1.0",
         "symfony/config": "^8.2",
@@ -36,6 +36,7 @@
         "symfony/security-core": "^8.2",
         "symfony/security-http": "^8.2",
         "symfony/service-contracts": "^3.8",
+        "symfony/uid": "^8.2",
         "twig/twig": "^3.31.1"
     },
     "require-dev": {
@@ -64,7 +65,7 @@
         "symfony/translation": "^8.2",
         "symfony/twig-bundle": "^8.2",
         "symfony/ux-twig-component": "^3.8",
-        "web-token/jwt-library": "^4.2"
+        "web-token/jwt-library": "~4.2.10 || ^4.3.1"
     },
     "suggest": {
         "doctrine/doctrine-bundle": "For the DBAL connection the store \"dbal\" names",
