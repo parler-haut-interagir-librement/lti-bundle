@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=c02961881be860c1df694fa582d5d9e1e537ada97d5501ad12d476a30432b450 -->
+<!-- phil-dev source-sha256=cd0137de7ce7b14f4d6f55fc89bac9b7fdf88cbb2edf5ffa9180c51c1f06a8db -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,18 @@ Tous les changements notables de `phil/lti-bundle` sont consignés dans ce fichi
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.2.4-alpha - 2026-12-11
 
-La prochaine version est la 0.2.3-alpha.
+### Sécurité
+
+- Exige Symfony UX 3.9 (`symfony/ux-twig-component`), pour son durcissement des requêtes auxquelles les composants
+  répondent ; les versions antérieures ne sont plus acceptées.
+
+### Modifié
+
+- Accepte `phil/safe-http` 0.4, la version mineure qu'ouvre sa branche principale, en plus de la 0.3.
+
+## 0.2.3-alpha - 2026-12-08
 
 ### Modifié
 
