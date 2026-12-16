@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=93582421cd5b23b4f8c3d940b1775d2581d864f8bf956df1b93fbfdd97c4e750 -->
+<!-- phil-dev source-sha256=b957154f07d6611bc83ebe17d1f2142ef5d1e7dd1176348e6e45b9bb64a0b2b1 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,20 @@
 Tous les changements notables de `phil/lti-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.1-alpha - 2026-12-16
+
+### Sécurité
+
+- Exige `symfony/http-foundation`, `symfony/routing`, `symfony/security-core` et `symfony/security-http` en 8.2.2 : les
+  versions de sécurité de Symfony du 2026-12-16 corrigent les avis sur les versions antérieures, qui ne sont plus
+  acceptées. Les avis corrigés : `symfony/http-foundation` `CVE-2026-149603` (élevé), `CVE-2026-149628` (élevé),
+  `CVE-2026-151726` (élevé), `CVE-2026-149601`, `CVE-2026-149602`, `CVE-2026-149622`, `CVE-2026-151222` et
+  `CVE-2026-150267` ; `symfony/routing` `CVE-2026-149619`, `CVE-2026-149620` et `CVE-2026-149621` ;
+  `symfony/security-core` `CVE-2026-149612`, `CVE-2026-151742` et `CVE-2026-149627` ; `symfony/security-http`
+  `CVE-2026-149632` (élevé), `CVE-2026-149629`, `CVE-2026-151728` et `CVE-2026-151739`.
+- Exige `phil/safe-http` 0.5.1-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus acceptées.
+- Exige `phil/lti` 0.3.1-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus acceptées.
 
 ## 0.3.0-alpha - 2026-12-15
 
