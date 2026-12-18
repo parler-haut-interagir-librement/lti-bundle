@@ -3,7 +3,7 @@
 ## Requirements
 
 - PHP 8.5 or later;
-- Symfony 8.2 FrameworkBundle, SecurityBundle and TwigBundle;
+- Symfony 8.2.2 FrameworkBundle, SecurityBundle and TwigBundle;
 - Doctrine DBAL 4 with DoctrineBundle, for the store `dbal`;
 - Symfony KeyManagement with a KMS client, for keys kept in the table;
 - optional: the ORM, for the migrations; Console, for the commands; Messenger, to send scores through a bus;
@@ -84,7 +84,7 @@ The form of a launch draws its button with the recipe `Button` of the kit, insta
 rendered from `vendor/`:
 
 ```sh
-php bin/console ux:install button --kit=github.com/parler-haut-interagir-librement/ux-kit
+php bin/console ux:install button --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
 ```
 
 The Shadcn kit's `Button` takes the same props. The recipe is found under the components subdirectory of the

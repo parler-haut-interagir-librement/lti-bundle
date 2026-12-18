@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=b957154f07d6611bc83ebe17d1f2142ef5d1e7dd1176348e6e45b9bb64a0b2b1 -->
+<!-- phil-dev source-sha256=17e51a07f4df8e3ff33787278ad9d748c47a29ffad043e51b87a0daaa7654b9f -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/lti-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.2-alpha - 2026-12-18
+
+### Modifié
+
+- Les dépendances de développement prennent `phil/ux-kit-bundle`, le nouveau nom de `phil/ux-kit`.
+- Accepte `phil/url` 0.3, la version mineure qu'ouvre sa branche principale, ainsi que 0.1.6 et 0.2.
 
 ## 0.3.1-alpha - 2026-12-16
 
