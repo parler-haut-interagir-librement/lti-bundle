@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=17e51a07f4df8e3ff33787278ad9d748c47a29ffad043e51b87a0daaa7654b9f -->
+<!-- phil-dev source-sha256=ff16f7d2bf0910259d95912b5b037bf8506c5458c04a5db0ff1dd148bc15f79f -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,25 @@
 Tous les changements notables de `phil/lti-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.3-alpha - 2026-12-22
+
+### Modifié
+
+- Le bouton du formulaire posté prend la variante par défaut du nouveau `Button` de `phil/ux-kit-bundle`, `primary`.
+
+### Corrigé
+
+- L'écart de la commande qui répare les dates des notes dure le temps prévu autour d'un changement d'heure, quand
+  l'horloge est dans un fuseau qui en a un : l'écart était d'une heure.
+
+### Sécurité
+
+- Exige `phil/lti` 0.3.3-alpha, publiée avec cette version, qui n'envoie le jeton d'accès d'une plateforme qu'aux
+  origines données par le lancement ; les versions antérieures ne sont plus acceptées.
+- Exige `twig/twig` 3.32.1 : la version de sécurité de Twig du 2026-12-21 corrige les avis sur les versions antérieures,
+  qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé), `CVE-2026-156288`, `CVE-2026-156285` et
+  `CVE-2026-156286`.
 
 ## 0.3.2-alpha - 2026-12-18
 

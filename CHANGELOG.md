@@ -6,6 +6,25 @@ All notable changes to `phil/lti-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.3.3-alpha - 2026-12-22
+
+### Changed
+
+- The button of the form post takes the default variant of the new `Button` of `phil/ux-kit-bundle`, `primary`.
+
+### Fixed
+
+- The skew of the command that repairs the dates of scores lasts the time set around a change of time, when the clock
+  runs in a timezone that has one: it was an hour off.
+
+### Security
+
+- Requires `phil/lti` 0.3.3-alpha, released beside this version, which sends the access token of a platform only to the
+  origins the launch gave; earlier versions are no longer accepted.
+- Requires `twig/twig` 3.32.1: the security release of Twig of 2026-12-21 fixes the advisories on the earlier versions,
+  which are no longer accepted. The advisories fixed: `CVE-2026-156287` (high), `CVE-2026-156288`, `CVE-2026-156285` and
+  `CVE-2026-156286`.
+
 ## 0.3.2-alpha - 2026-12-18
 
 ### Changed

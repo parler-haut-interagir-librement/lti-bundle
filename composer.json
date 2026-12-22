@@ -24,7 +24,7 @@
         "ext-mbstring": "*",
         "ext-sodium": "*",
         "doctrine/dbal": "^4.6",
-        "phil/lti": "^0.3.1@dev",
+        "phil/lti": "^0.3.3@dev",
         "phil/safe-http": "^0.5.1@dev",
         "phil/url": "^0.1.6@dev || ^0.2@dev || ^0.3@dev",
         "psr/clock": "^1.0",
@@ -37,7 +37,7 @@
         "symfony/security-http": "^8.2.2",
         "symfony/service-contracts": "^3.8",
         "symfony/uid": "^8.2",
-        "twig/twig": "^3.31.1"
+        "twig/twig": "^3.32.1"
     },
     "require-dev": {
         "ext-dom": "*",
