@@ -6,6 +6,18 @@ All notable changes to `phil/lti-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.3.4-alpha - 2026-12-26
+
+### Changed
+
+- Accepts `phil/safe-http` 0.6, the minor version its main branch opens, as well as 0.5.1.
+
+### Security
+
+- Requires `phil/lti` 0.3.4-alpha, its latest security release; earlier versions are no longer accepted.
+- The development requirements take `web-token/jwt-library` 4.3.1, the security release `phil/lti` requires already; the
+  4.2 versions are no longer accepted.
+
 ## 0.3.3-alpha - 2026-12-22
 
 ### Changed

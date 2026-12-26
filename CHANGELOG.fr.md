@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=ff16f7d2bf0910259d95912b5b037bf8506c5458c04a5db0ff1dd148bc15f79f -->
+<!-- phil-dev source-sha256=5d39c82290ddd4461a9bb6fa5a5f0adcfc8a1e48a49b6f18a7debe7f73f7f37d -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,18 @@
 Tous les changements notables de `phil/lti-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.4-alpha - 2026-12-26
+
+### Modifié
+
+- Accepte `phil/safe-http` 0.6, la version mineure qu'ouvre sa branche principale, ainsi que 0.5.1.
+
+### Sécurité
+
+- Exige `phil/lti` 0.3.4-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus acceptées.
+- Les dépendances de développement prennent `web-token/jwt-library` 4.3.1, la version de sécurité que `phil/lti` exige
+  déjà ; les versions 4.2 ne sont plus acceptées.
 
 ## 0.3.3-alpha - 2026-12-22
 
